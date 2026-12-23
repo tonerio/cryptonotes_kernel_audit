@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0.0",
+  "audit_date": "2026-12-23",
+  "license": "Apache-2.0",
+  "pinned_upstream": {
+    "repository": "anthropics/crypto-notes",
+    "commit": "a9d52cd52f439085d5bcb306a8c318cd258878e9",
+    "lean_toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib_repository": "leanprover-community/mathlib4",
+    "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+  },
+  "harness_audit": {
+    "check_script": "notes/000017-index-of-encryption-and-complexity-notes/lean/check.py",
+    "replayer_module": "notes/000017-index-of-encryption-and-complexity-notes/lean/tools/Replay.lean",
+    "selftest_accepted_valid": 1,
+    "selftest_refused_faults": 61,
+    "independent_probe_file": "audit/IndependentKernelProbe.lean",
+    "independent_probe_output": "results/independent_kernel_probe.out",
+    "independent_probe_checked_theorems": 29,
+    "independent_probe_corollaries": 3,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "totals": {
+    "notes_replayed": 8,
+    "full_modules_built": 1815,
+    "trusted_modules_built": 113,
+    "declared_theorems_passed": 106,
+    "planted_controls_rejected": 24,
+    "kernel_failures": 0
+  },
+  "developments": [
+    {
+      "note_id": "000139",
+      "project_name": "000139-p-needs-superlinear-circuits",
+      "full_modules": 368,
+      "trusted_modules": 19,
+      "trusted_files": 5,
+      "trusted_lines": 353,
+      "library_files": 14,
+      "library_lines": 1375,
+      "theorems_passed": 11,
+      "controls_rejected": 3,
+      "groups": [
+        {
+          "name": "main",
+          "hash": "35c8f0d59338940e",
+          "status": "passed",
+          "done_bad": 0
+        }
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "headline_theorems": [
+        "Superlinear.superlinear_bound",
+        "Superlinear.no_linear_circuits",
+        "Superlinear.lookupParity_is_hard"
+      ],
+      "semantic_boundary": "Single-output decision language (Superlinear.lookupParity : Set (List Bool), output arity Unit) in deterministic polynomial time Complexity.P requiring > n * (log_2 n)^c gates over the full binary basis B_2 (all arity <= 2 Boolean gates, unrestricted fan-out and depth) at every sufficiently large input length n."
+    },
+    {
+      "note_id": "000020",
+      "project_name": "000020-unconditional-pke",
+      "full_modules": 456,
+      "trusted_modules": 39,
+      "trusted_files": 13,
+      "trusted_lines": 1083,
+      "library_files": 26,
+      "library_lines": 3075,
+      "theorems_passed": 14,
+      "controls_rejected": 3,
+      "groups": [
+        {
+          "name": "main",
+          "hash": "44415ca4d2265286",
+          "status": "passed",
+          "done_bad": 0
+        },
+        {
+          "name": "attacks",
+          "hash": "ff9382979c589e14",
+          "status": "passed",
+          "done_bad": 0
+        },
+        {
+          "name": "channels",
+          "hash": "8b919f889fe2232a",
+          "status": "passed",
+          "done_bad": 0
+        },
+        {
+          "name": "wires",
+          "hash": "bd6931d5c2dbcb35",
+          "status": "passed",
+          "done_bad": 0
+        }
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "headline_theorems": [
+        "UnconditionalEncryption.main_theorem",
+        "UnconditionalEncryption.lower_bound_is_unavoidable",
+        "UnconditionalEncryption.MainTheorem.superlinear",
+        "UnconditionalEncryption.broken_by_RAM",
+        "UnconditionalEncryption.broken_by_circuits",
+        "UnconditionalEncryption.starting_size"
+      ],
+      "semantic_boundary": "Fine-grained circuit-bounded public-key encryption (n-gate honest algorithms vs n*(log_2 n)^c Boolean and quantum circuit adversaries). The note's own trusted statements also prove BrokenByRAM (broken in linear time on a word RAM), BrokenByCircuits (broken above O(n log n) gates), and StartingSize (asymptotic gap regime requires 2^5200 <= log_2 n)."
+    },
+    {
+      "note_id": "000189",
+      "project_name": "000189-two-relators-undecidable",
+      "full_modules": 134,
+      "trusted_modules": 4,
+      "trusted_files": 3,
+      "trusted_lines": 119,
+      "library_files": 1,
+      "library_lines": 12,
+      "theorems_passed": 7,
+      "controls_rejected": 3,
+      "groups": [
+        {
+          "name": "main",
+          "hash": "e6d1c6240fa593c9",
+          "status": "passed",
+          "done_bad": 0
+        }
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "headline_theorems": [
+        "TwoRelators.embedding_theorem",
+        "TwoRelators.unsolvable_word_problem",
+        "TwoRelators.minimum_is_two"
+      ],
+      "semantic_boundary": "Uses Mathlib PresentedGroup, FreeGroup.mk, and ComputablePred directly. Transfers from 2-generator Fin 2 presentations to countable Nat generator presentations by free-group retraction; MinimumIsTwo also formalizes Magnus's decidability theorem for one-relator groups."
+    },
+    {
+      "note_id": "000104",
+      "project_name": "000104-six-round-feistel-ideal-cipher",
+      "full_modules": 211,
+      "trusted_modules": 14,
+      "trusted_files": 4,
+      "trusted_lines": 503,
+      "library_files": 10,
+      "library_lines": 898,
+      "theorems_passed": 18,
+      "controls_rejected": 3,
+      "groups": [
+        {
+          "name": "main",
+          "hash": "12802005b88dfe6f",
+          "status": "passed",
+          "done_bad": 0
+        }
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "headline_theorems": [
+        "SixRounds.six_rounds_suffice",
+        "SixRounds.five_rounds_fail",
+        "SixRounds.six_is_the_minimum"
+      ],
+      "semantic_boundary": "Adaptive q-query indifferentiability of 6-round Feistel over (Fin n -> ZMod 2)^2 with forward/inverse permutation queries and public random round-function queries (simulator query budget <= 2^37 * q^8, distinguishing advantage <= 2^39 * q^8 / 2^n, plus polynomial-time simulator efficiency IsEfficient; specialization kappa = 0 recovers unkeyed random permutation indifferentiability)."
+    },
+    {
+      "note_id": "000166",
+      "project_name": "000166-sakoda-sipser-one-way-liveness",
+      "full_modules": 28,
+      "trusted_modules": 2,
+      "trusted_files": 2,
+      "trusted_lines": 246,
+      "library_files": 0,
+      "library_lines": 0,
+      "theorems_passed": 15,
+      "controls_rejected": 3,
+      "groups": [
+        {
+          "name": "main",
+          "hash": "87c084ec555b38ac",
+          "status": "passed",
+          "done_bad": 0
+        }
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "headline_theorems": [
+        "TwoWayAutomata.sakoda_sipser",
+        "TwoWayAutomata.sakoda_sipser_two_way",
+        "TwoWayAutomata.liveness_lower_bound",
+        "TwoWayAutomata.exponential_gap"
+      ],
+      "semantic_boundary": "Standalone 28-module development (zero Shared library dependencies) proving an Omega(2^(h/7)) state lower bound against every unrestricted two-way deterministic finite automaton (TwoDFA with left and right endmarkers) recognizing a 4-letter one-way NFA liveness language (and binary alphabet via ExponentialGapBinary)."
+    },
+    {
+      "note_id": "000177",
+      "project_name": "000177-cutting-planes-need-large-coefficients",
+      "full_modules": 126,
+      "trusted_modules": 10,
+      "trusted_files": 3,
+      "trusted_lines": 298,
+      "library_files": 7,
+      "library_lines": 573,
+      "theorems_passed": 7,
+      "controls_rejected": 3,
+      "groups": [
+        {
+          "name": "main",
+          "hash": "44c637a10819aec0",
+          "status": "passed",
+          "done_bad": 0
+        }
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "headline_theorems": [
+        "LargeCoefficients.cutting_planes_separation",
+        "LargeCoefficients.polynomial_coefficients",
+        "LargeCoefficients.no_simulation"
+      ],
+      "semantic_boundary": "Explicit 4-CNF family with O(m)-line syntactic Cutting Planes refutations using O(k)-bit integers (k = m^(1/10 + o(1))), while every syntactic or semantic Cutting Planes refutation with coefficients below 2^(k/3) requires >= 2^(m^(1/10 - epsilon)) lines (separating general binary-encoded CP from both poly-bounded CP* and unary-sized CP)."
+    },
+    {
+      "note_id": "000146",
+      "project_name": "000146-inner-product-depth-two-threshold",
+      "full_modules": 266,
+      "trusted_modules": 12,
+      "trusted_files": 2,
+      "trusted_lines": 285,
+      "library_files": 10,
+      "library_lines": 1060,
+      "theorems_passed": 12,
+      "controls_rejected": 3,
+      "groups": [
+        {
+          "name": "main",
+          "hash": "f0981a9d12a10266",
+          "status": "passed",
+          "done_bad": 0
+        }
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "headline_theorems": [
+        "ThresholdCircuits.inner_product_is_hard",
+        "ThresholdCircuits.circuit_tradeoff",
+        "ThresholdCircuits.rigidity"
+      ],
+      "semantic_boundary": "Proves 2^(c * n^(1/12)) size lower bound for Inner Product mod 2 at correlation >= 1/2 + epsilon against depth-two linear threshold circuits (THR o THR) with arbitrary unbounded real weights (R) and real thresholds on both bottom and output gates (plus direct input-to-output wires)."
+    },
+    {
+      "note_id": "000152",
+      "project_name": "000152-tight-krw-conjecture-false",
+      "full_modules": 226,
+      "trusted_modules": 13,
+      "trusted_files": 3,
+      "trusted_lines": 426,
+      "library_files": 10,
+      "library_lines": 963,
+      "theorems_passed": 22,
+      "controls_rejected": 3,
+      "groups": [
+        {
+          "name": "main",
+          "hash": "42d76ee6968f130c",
+          "status": "passed",
+          "done_bad": 0
+        }
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "headline_theorems": [
+        "KRW.tight_forms_are_false",
+        "KRW.every_outer_function_is_almost_free",
+        "KRW.any_logarithmic_loss",
+        "KRW.open_forms_separate"
+      ],
+      "semantic_boundary": "Refutes Conjecture .depth (c * log_2(mn) + C) .total on total non-constant Boolean functions for all c < 1 and all C : R (including all additive-constant bounds c = 0), and refutes arbitrary logarithmic loss under P != NC^1 (AnyLogarithmicLoss), while OpenFormsSeparate proves that weaker polylogarithmic-loss and WeakConjecture formulations remain open and still imply P is not contained in NC^1."
+    }
+  ]
+}

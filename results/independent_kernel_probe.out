@@ -1,0 +1,70 @@
+Superlinear.superlinear_bound : Superlinear.SuperlinearBound
+'Superlinear.superlinear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Superlinear.no_linear_circuits : Superlinear.NoLinearCircuits
+'Superlinear.no_linear_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Superlinear.lookupParity_is_hard : Superlinear.LookupParityIsHard
+'Superlinear.lookupParity_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnconditionalEncryption.main_theorem : UnconditionalEncryption.MainTheorem
+'UnconditionalEncryption.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnconditionalEncryption.lower_bound_is_unavoidable : UnconditionalEncryption.LowerBoundIsUnavoidable
+'UnconditionalEncryption.lower_bound_is_unavoidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnconditionalEncryption.MainTheorem.superlinear : UnconditionalEncryption.MainTheorem →
+  ∃ L ∈ Complexity.NP,
+    ∃ c > 0,
+      ∀ᶠ (n : ℕ) in atTop,
+        ∀ (s : ℕ),
+          Complexity.InSize Complexity.GateSet.binary (Complexity.atLength L n) s → ↑n * Real.logb 2 ↑n ^ c < ↑s
+'UnconditionalEncryption.MainTheorem.superlinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnconditionalEncryption.broken_by_RAM : UnconditionalEncryption.BrokenByRAM
+'UnconditionalEncryption.broken_by_RAM' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnconditionalEncryption.broken_by_circuits : UnconditionalEncryption.BrokenByCircuits
+'UnconditionalEncryption.broken_by_circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnconditionalEncryption.starting_size : UnconditionalEncryption.StartingSize
+'UnconditionalEncryption.starting_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoRelators.embedding_theorem : TwoRelators.EmbeddingTheorem
+'TwoRelators.embedding_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoRelators.unsolvable_word_problem : TwoRelators.UnsolvableWordProblem
+'TwoRelators.unsolvable_word_problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoRelators.minimum_is_two : TwoRelators.MinimumIsTwo
+'TwoRelators.minimum_is_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+SixRounds.six_rounds_suffice : SixRounds.SixRoundsSuffice
+'SixRounds.six_rounds_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+SixRounds.five_rounds_fail : SixRounds.FiveRoundsFail
+'SixRounds.five_rounds_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+SixRounds.six_is_the_minimum : SixRounds.SixIsTheMinimum
+'SixRounds.six_is_the_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoWayAutomata.sakoda_sipser : TwoWayAutomata.SakodaSipser
+'TwoWayAutomata.sakoda_sipser' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoWayAutomata.sakoda_sipser_two_way : TwoWayAutomata.SakodaSipserTwoWay
+'TwoWayAutomata.sakoda_sipser_two_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoWayAutomata.liveness_lower_bound : TwoWayAutomata.LivenessLowerBound
+'TwoWayAutomata.liveness_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoWayAutomata.exponential_gap : TwoWayAutomata.ExponentialGap
+'TwoWayAutomata.exponential_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+LargeCoefficients.cutting_planes_separation : LargeCoefficients.CuttingPlanesSeparation
+'LargeCoefficients.cutting_planes_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+LargeCoefficients.polynomial_coefficients : LargeCoefficients.PolynomialCoefficients
+'LargeCoefficients.polynomial_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+LargeCoefficients.no_simulation : LargeCoefficients.NoSimulation
+'LargeCoefficients.no_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThresholdCircuits.inner_product_is_hard : ThresholdCircuits.InnerProductIsHard
+'ThresholdCircuits.inner_product_is_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThresholdCircuits.circuit_tradeoff : ThresholdCircuits.CircuitTradeoff
+'ThresholdCircuits.circuit_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThresholdCircuits.rigidity : ThresholdCircuits.Rigidity
+'ThresholdCircuits.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+KRW.tight_forms_are_false : KRW.TightFormsAreFalse
+'KRW.tight_forms_are_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+KRW.every_outer_function_is_almost_free : KRW.EveryOuterFunctionIsAlmostFree
+'KRW.every_outer_function_is_almost_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+KRW.any_logarithmic_loss : KRW.AnyLogarithmicLoss
+'KRW.any_logarithmic_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+KRW.open_forms_separate : KRW.OpenFormsSeparate
+'KRW.open_forms_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CryptonotesKernelAudit.superlinear_at_all_large_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CryptonotesKernelAudit.countable_two_relator_word_problem_undecidable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CryptonotesKernelAudit.no_additive_total_demorgan_depth_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
